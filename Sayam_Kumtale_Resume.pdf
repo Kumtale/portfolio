@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6345 >>
+stream
+0.04 0.05 0.10 rg 0.00 733.89 595.28 108.00 re f
+0.49 0.28 0.94 rg 0.00 730.89 595.28 3.00 re f
+BT 1 1 1 rg /F2 24 Tf 1 0 0 1 46.00 795.89 Tm (SAYAM KUMTALE) Tj ET
+BT 0.78 0.72 0.98 rg /F1 11 Tf 1 0 0 1 46.00 775.89 Tm (Web Developer | React JS Developer | Software Developer) Tj ET
+BT 0.82 0.85 0.92 rg /F1 9 Tf 1 0 0 1 46.00 755.89 Tm (Pune, Maharashtra, India  |  sayamkumtale@gmail.com  |  +91 9975655366) Tj ET
+BT 0.68 0.74 0.88 rg /F1 8.8 Tf 1 0 0 1 46.00 742.89 Tm (LinkedIn: linkedin.com/in/sayam-kumtale-80a531265) Tj ET
+BT 0.35 0.20 0.72 rg /F2 10.5 Tf 1 0 0 1 46.00 703.89 Tm (SUMMARY) Tj ET
+0.49 0.28 0.94 RG 1.1 w 46.00 698.89 m 549.28 698.89 l S
+BT 0.18 0.20 0.28 rg /F1 9.4 Tf 1 0 0 1 46.00 683.89 Tm (I'm a BCA graduate with hands-on experience in web application development using React JS,) Tj ET
+BT 0.18 0.20 0.28 rg /F1 9.4 Tf 1 0 0 1 46.00 670.39 Tm (ASP.NET, HTML, CSS, and JavaScript. I enjoy building responsive websites, interactive interfaces,) Tj ET
+BT 0.18 0.20 0.28 rg /F1 9.4 Tf 1 0 0 1 46.00 656.89 Tm (and practical software solutions. I have also developed academic projects involving e-commerce) Tj ET
+BT 0.18 0.20 0.28 rg /F1 9.4 Tf 1 0 0 1 46.00 643.39 Tm (platforms, inventory management, and dynamic product filtering.) Tj ET
+BT 0.35 0.20 0.72 rg /F2 10.5 Tf 1 0 0 1 46.00 619.89 Tm (TECHNICAL SKILLS) Tj ET
+0.49 0.28 0.94 RG 1.1 w 46.00 614.89 m 549.28 614.89 l S
+BT 0.12 0.14 0.22 rg /F2 9.3 Tf 1 0 0 1 46.00 599.89 Tm (Frontend:) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.2 Tf 1 0 0 1 160.00 599.89 Tm (HTML5, CSS3, JavaScript ES6, React JS, Responsive Design) Tj ET
+BT 0.12 0.14 0.22 rg /F2 9.3 Tf 1 0 0 1 46.00 583.09 Tm (Programming:) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.2 Tf 1 0 0 1 160.00 583.09 Tm (Python, OOPs, Data Structures, ASP.NET) Tj ET
+BT 0.12 0.14 0.22 rg /F2 9.3 Tf 1 0 0 1 46.00 566.29 Tm (Database & Analytics:) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.2 Tf 1 0 0 1 160.00 566.29 Tm (SQL, Microsoft Excel, Power BI, Data Cleaning, Pivot Tables, VLOOKUP /) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.2 Tf 1 0 0 1 160.00 553.49 Tm (XLOOKUP) Tj ET
+BT 0.12 0.14 0.22 rg /F2 9.3 Tf 1 0 0 1 46.00 536.69 Tm (Core Concepts:) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.2 Tf 1 0 0 1 160.00 536.69 Tm (Components, Props, State, Hooks, User Authentication, Dynamic Search &) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.2 Tf 1 0 0 1 160.00 523.89 Tm (Filtering, Admin Panel Development, Reusable Components) Tj ET
+BT 0.35 0.20 0.72 rg /F2 10.5 Tf 1 0 0 1 46.00 497.09 Tm (FEATURED PROJECTS) Tj ET
+0.49 0.28 0.94 RG 1.1 w 46.00 492.09 m 549.28 492.09 l S
+BT 0.10 0.12 0.20 rg /F2 10.2 Tf 1 0 0 1 46.00 477.09 Tm (Laptop E-Commerce Shop) Tj ET
+BT 0.38 0.22 0.74 rg /F2 8.8 Tf 1 0 0 1 511.97 477.09 Tm (React JS) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 463.59 Tm (-  Product listing and shopping cart with responsive UI.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 451.39 Tm (-  User authentication and dynamic search and filtering.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 439.19 Tm (-  Mock backend integration.) Tj ET
+BT 0.10 0.12 0.20 rg /F2 10.2 Tf 1 0 0 1 46.00 419.99 Tm (Ultra Core E-Commerce Website) Tj ET
+BT 0.38 0.22 0.74 rg /F2 8.8 Tf 1 0 0 1 516.63 419.99 Tm (ASP.NET) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 406.49 Tm (-  Separate customer and admin panels for product browsing, cart management, and order) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 394.29 Tm (   handling.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 382.09 Tm (-  Customer feedback module and admin product management.) Tj ET
+BT 0.10 0.12 0.20 rg /F2 10.2 Tf 1 0 0 1 46.00 362.89 Tm (Car Showroom Management System) Tj ET
+BT 0.38 0.22 0.74 rg /F2 8.8 Tf 1 0 0 1 474.66 362.89 Tm (HTML, JavaScript) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 349.39 Tm (-  Car inventory management, customer data management, and sales records management.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 337.19 Tm (-  Developed as a collaborative team project.) Tj ET
+BT 0.35 0.20 0.72 rg /F2 10.5 Tf 1 0 0 1 46.00 312.99 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.49 0.28 0.94 RG 1.1 w 46.00 307.99 m 549.28 307.99 l S
+BT 0.10 0.12 0.20 rg /F2 10.1 Tf 1 0 0 1 46.00 292.99 Tm (Clerk - Kalpdrum Gramin Bighar Pathsantha) Tj ET
+BT 0.35 0.38 0.48 rg /F1 8.8 Tf 1 0 0 1 467.35 292.99 Tm (June 2026 - Present) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 279.49 Tm (-  Daily records and documentation.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 267.29 Tm (-  Customer transactions and queries.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 255.09 Tm (-  Data entry and office administration.) Tj ET
+BT 0.10 0.12 0.20 rg /F2 10.1 Tf 1 0 0 1 46.00 234.89 Tm (Sales Executive - Chandu Kaka Saraf and Jeweller) Tj ET
+BT 0.35 0.38 0.48 rg /F1 8.8 Tf 1 0 0 1 441.48 234.89 Tm (September 2025 - May 2026) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 221.39 Tm (-  Customer relationship management.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 209.19 Tm (-  Product explanation and sales.) Tj ET
+BT 0.22 0.24 0.33 rg /F1 9.1 Tf 1 0 0 1 52.00 196.99 Tm (-  Billing and sales records.) Tj ET
+BT 0.35 0.20 0.72 rg /F2 10.5 Tf 1 0 0 1 46.00 172.79 Tm (EDUCATION) Tj ET
+0.49 0.28 0.94 RG 1.1 w 46.00 167.79 m 549.28 167.79 l S
+BT 0.10 0.12 0.20 rg /F2 9.9 Tf 1 0 0 1 46.00 152.79 Tm (BCA - Bachelor of Computer Applications) Tj ET
+BT 0.35 0.38 0.48 rg /F1 8.8 Tf 1 0 0 1 450.10 152.79 Tm (August 2022 - June 2025) Tj ET
+BT 0.25 0.28 0.38 rg /F1 9 Tf 1 0 0 1 48.00 140.29 Tm (V. P. Institute of Management Studies & Research, Sangli  |  CGPA: 7.74) Tj ET
+BT 0.10 0.12 0.20 rg /F2 9.9 Tf 1 0 0 1 46.00 123.29 Tm (HSC) Tj ET
+BT 0.35 0.38 0.48 rg /F1 8.8 Tf 1 0 0 1 532.03 123.29 Tm (2022) Tj ET
+BT 0.25 0.28 0.38 rg /F1 9 Tf 1 0 0 1 48.00 110.79 Tm (DKTE Science and Commerce College, Ichalkaranji  |  74%) Tj ET
+BT 0.10 0.12 0.20 rg /F2 9.9 Tf 1 0 0 1 46.00 93.79 Tm (SSC) Tj ET
+BT 0.35 0.38 0.48 rg /F1 8.8 Tf 1 0 0 1 532.03 93.79 Tm (2020) Tj ET
+BT 0.25 0.28 0.38 rg /F1 9 Tf 1 0 0 1 48.00 81.29 Tm (Laxminarayan Malu High School, Jaysingpur  |  75%) Tj ET
+0.82 0.84 0.90 RG 0.5 w 46.00 34.00 m 549.28 34.00 l S
+BT 0.48 0.50 0.58 rg /F1 7.8 Tf 1 0 0 1 46.00 21.00 Tm (Sayam Kumtale - Developer Resume) Tj ET
+BT 0.48 0.50 0.58 rg /F1 7.8 Tf 1 0 0 1 465.20 21.00 Tm (sayamkumtale@gmail.com) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6799
+%%EOF
